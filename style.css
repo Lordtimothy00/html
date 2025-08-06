@@ -1,0 +1,12 @@
+*{
+    color: rgba(160, 141, 37, 0.726);
+}
+/*body{
+    background-color: #f0f0f0;
+}*/
+body{
+    background-image: url("./image/cars.jpg");
+    background-size: cover;
+    background-position: center;
+}
+    
